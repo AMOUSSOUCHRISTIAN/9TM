@@ -1,0 +1,8 @@
+# Dev artifacts not needed for the live site
+PW Studio (offline).html
+screenshots/
+uploads/
+.thumbnail
+.DS_Store
+node_modules/
+.vercel
